@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "id": "security",
+  "order": 40,
+  "default": false,
+  "name_zh": "白帽安全",
+  "name_en": "Security",
+  "description_zh": "面向安全与取证：密码学（哈希、口令派生、令牌、TOTP、JWT、XOR 教学）、编码混淆、网络侦察、正则与载荷分析、字节数值、时间线取证、随机数与标识；实验性工具收入折叠的进阶组，取色器默认隐藏（搜索仍可命中）。",
+  "description_en": "For security and forensics: cryptography (hashes, password derivation, tokens, TOTP, JWT, teaching XOR), encoding and obfuscation, network reconnaissance, regex and payload analysis, bytes and numbers, timeline forensics, randomness and IDs. Experimental tools are collapsed under Advanced; the color picker is hidden from the menu but searchable.",
+  "groups": [
+    {
+      "id": "sec-crypto",
+      "name_zh": "密码学：哈希、口令与令牌",
+      "name_en": "Cryptography: Hashing, Secrets & Tokens",
+      "collapsed": false,
+      "badge_zh": "新",
+      "badge_en": "New",
+      "tools": [
+        "crypto.pbkdf2",
+        "crypto.password_strength",
+        "crypto.token",
+        "crypto.totp",
+        "crypto.jwt",
+        "crypto.xor",
+        "hash.md5",
+        "hash.sha1",
+        "hash.sha256",
+        "hash.sha512",
+        "hash.hmac",
+        "hash.file",
+        "hash.compare",
+        "hash.uuid4"
+      ]
+    },
+    {
+      "id": "sec-encoding",
+      "name_zh": "编码、字符集与混淆",
+      "name_en": "Encoding, Charsets & Obfuscation",
+      "collapsed": false,
+      "tools": [
+        "encoding.base64",
+        "encoding.base64url",
+        "encoding.hex",
+        "encoding.url",
+        "encoding.html",
+        "encoding.unicode_escape",
+        "encoding.jwt",
+        "encoding.charset"
+      ]
+    },
+    {
+      "id": "sec-network",
+      "name_zh": "网络侦察",
+      "name_en": "Network Reconnaissance",
+      "collapsed": false,
+      "tools": [
+        "network.cidr",
+        "network.dns",
+        "network.tcp",
+        "network.http",
+        "network.url"
+      ]
+    },
+    {
+      "id": "sec-text",
+      "name_zh": "文本、正则与数据格式",
+      "name_en": "Text, Regex & Data Formats",
+      "collapsed": false,
+      "tools": [
+        "text.regex",
+        "text.frequency",
+        "text.dedup",
+        "text.sort",
+        "text.diff",
+        "format.json"
+      ]
+    },
+    {
+      "id": "sec-numeric",
+      "name_zh": "字节、数值与位运算",
+      "name_en": "Bytes, Numbers & Bit Operations",
+      "collapsed": false,
+      "tools": [
+        "numeric.base",
+        "numeric.bitwise"
+      ]
+    },
+    {
+      "id": "sec-time",
+      "name_zh": "时间线与取证",
+      "name_en": "Timeline & Forensics",
+      "collapsed": false,
+      "tools": [
+        "time.timestamp",
+        "time.date_diff"
+      ]
+    },
+    {
+      "id": "sec-random",
+      "name_zh": "随机数与标识",
+      "name_en": "Randomness & IDs",
+      "collapsed": false,
+      "tools": [
+        "misc.randstr",
+        "misc.uuid"
+      ]
+    },
+    {
+      "id": "sec-advanced",
+      "name_zh": "进阶与实验",
+      "name_en": "Advanced & Experiments",
+      "collapsed": true,
+      "tools": [
+        "encoding.base32",
+        "encoding.morse",
+        "encoding.rot13",
+        "hash.crc32",
+        "numeric.ieee754",
+        "misc.endian",
+        "misc.codepage",
+        "numeric.bytes",
+        "format.xml",
+        "format.csv_json",
+        "time.timezone",
+        "time.cron",
+        "text.stats",
+        "text.case",
+        "interpreter.stack_vm",
+        "interpreter.expression",
+        "interpreter.brainfuck",
+        "interpreter.lisp",
+        "misc.naming"
+      ]
+    }
+  ],
+  "hidden": [
+    "misc.color"
+  ],
+  "quick": [
+    "crypto.jwt",
+    "crypto.pbkdf2",
+    "crypto.totp",
+    "hash.sha256",
+    "hash.hmac",
+    "network.cidr",
+    "network.dns",
+    "text.regex"
+  ],
+  "unlisted_group": {
+    "id": "sec-more",
+    "name_zh": "其他工具",
+    "name_en": "More tools",
+    "collapsed": true
+  }
+}

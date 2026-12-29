@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.tar.gz
+
+# Rust 可选 sidecar：构建产物与预编译分发目录均不入库（夜间默认不提交二进制）
+toolbox/native/target/
+toolbox/native/bin/
+# R0 基准的大输入现生成目录（结果 JSON/MD 保留在 benchmarks/results/）
+benchmarks/.generated/
+
+# --- public snapshot exclusions (continuation desensitization, 2026-12-28) ---
+audit/evidence/
+audit/evidence-x/
+audit/evidence-perspectives/
+audit/evidence-perspectives-rereview/
+audit/evidence-linux/
+audit/evidence-continuation/
+audit/evening-desensitization-scan.md
+audit/evening-rust-benchmark.md
+OVERNIGHT_REPORT.md
+EVENING_REPORT.md
+HANDOFF.md

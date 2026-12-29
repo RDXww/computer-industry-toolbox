@@ -1,0 +1,17 @@
+[package]
+name = "toolbox-native"
+version = "0.1.0"
+edition = "2021"
+description = "Optional JSON-lines acceleration sidecar for the IT Toolbox (std-only, no third-party crates)."
+license = "MIT"
+
+[[bin]]
+name = "toolbox-native"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+# 注意：保持默认 panic=unwind，单请求 catch_unwind 隔离才有效；不要设 abort。

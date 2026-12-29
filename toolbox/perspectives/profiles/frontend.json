@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "id": "frontend",
+  "order": 20,
+  "default": false,
+  "name_zh": "前端开发",
+  "name_en": "Frontend",
+  "description_zh": "面向界面与 Web 前端开发：文本处理、数据格式、编码转义、界面样式、标识随机、网络调试与接口认证；冷门实验工具收入折叠的进阶组，趣味玩具默认隐藏（搜索仍可命中）。",
+  "description_en": "For UI and web frontend work: text processing, data formats, encoding and escaping, styling, IDs and randomness, network debugging and API authentication. Niche experiments live in a collapsed advanced group; toy tools are hidden from the menu but still searchable.",
+  "groups": [
+    {
+      "id": "fe-text",
+      "name_zh": "文本处理",
+      "name_en": "Text Processing",
+      "collapsed": false,
+      "tools": [
+        "text.case",
+        "text.sort",
+        "text.dedup",
+        "text.frequency",
+        "text.stats",
+        "text.diff",
+        "text.regex"
+      ]
+    },
+    {
+      "id": "fe-format",
+      "name_zh": "数据格式",
+      "name_en": "Data Formats",
+      "collapsed": false,
+      "tools": [
+        "format.json",
+        "format.csv_json"
+      ]
+    },
+    {
+      "id": "fe-encoding",
+      "name_zh": "编码与转义",
+      "name_en": "Encoding & Escaping",
+      "collapsed": false,
+      "tools": [
+        "encoding.base64",
+        "encoding.base64url",
+        "encoding.hex",
+        "encoding.url",
+        "encoding.html",
+        "encoding.unicode_escape",
+        "encoding.jwt",
+        "crypto.xor"
+      ]
+    },
+    {
+      "id": "fe-style",
+      "name_zh": "界面与样式",
+      "name_en": "UI & Styling",
+      "collapsed": false,
+      "tools": [
+        "misc.color",
+        "misc.naming"
+      ]
+    },
+    {
+      "id": "fe-identity",
+      "name_zh": "标识与随机",
+      "name_en": "IDs & Randomness",
+      "collapsed": false,
+      "tools": [
+        "hash.uuid4",
+        "misc.uuid",
+        "misc.randstr"
+      ]
+    },
+    {
+      "id": "fe-network",
+      "name_zh": "网络与调试",
+      "name_en": "Network & Debugging",
+      "collapsed": false,
+      "tools": [
+        "network.url",
+        "network.http",
+        "time.timestamp"
+      ]
+    },
+    {
+      "id": "fe-hash",
+      "name_zh": "哈希校验与容量单位",
+      "name_en": "Hashing, Checksums & Units",
+      "collapsed": false,
+      "tools": [
+        "hash.md5",
+        "hash.sha256",
+        "numeric.bytes"
+      ]
+    },
+    {
+      "id": "fe-auth",
+      "name_zh": "接口与认证",
+      "name_en": "APIs & Authentication",
+      "collapsed": false,
+      "tools": [
+        "crypto.jwt",
+        "crypto.password_strength",
+        "crypto.pbkdf2",
+        "crypto.token",
+        "crypto.totp"
+      ]
+    },
+    {
+      "id": "fe-advanced",
+      "name_zh": "进阶与实验",
+      "name_en": "Advanced & Experiments",
+      "collapsed": true,
+      "tools": [
+        "encoding.base32",
+        "encoding.charset",
+        "hash.sha1",
+        "hash.sha512",
+        "hash.hmac",
+        "hash.crc32",
+        "hash.file",
+        "hash.compare",
+        "numeric.base",
+        "numeric.bitwise",
+        "numeric.ieee754",
+        "format.xml",
+        "time.date_diff",
+        "time.timezone",
+        "time.cron",
+        "network.cidr",
+        "network.tcp",
+        "network.dns",
+        "interpreter.expression",
+        "misc.endian",
+        "misc.codepage"
+      ]
+    }
+  ],
+  "hidden": [
+    "encoding.morse",
+    "encoding.rot13",
+    "interpreter.brainfuck",
+    "interpreter.lisp",
+    "interpreter.stack_vm"
+  ],
+  "quick": [
+    "encoding.base64",
+    "format.json",
+    "text.regex",
+    "crypto.jwt",
+    "network.url",
+    "misc.color"
+  ],
+  "unlisted_group": {
+    "id": "fe-more",
+    "name_zh": "其他工具",
+    "name_en": "More tools",
+    "collapsed": true
+  }
+}

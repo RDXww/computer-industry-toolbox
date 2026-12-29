@@ -1,0 +1,7 @@
+# 仅对本机 gnu 目标静态链接 mingw 运行时（libgcc_s_seh/libwinpthread 等），
+# 使 release 单文件只依赖系统 DLL。不影响 msvc 目标（本机无 link.exe，不构建它）。
+[target.x86_64-pc-windows-gnu]
+# -static：静态链接 libgcc_s_seh/libwinpthread/libstdc++ 等 mingw 运行时；
+# +crt-static：尽量静态链接 UCRT，使产物只依赖 KERNEL32/ntdll/bcryptprimitives
+# 等 Windows 系统组件（若工具链不支持则回退为系统 UCRT API set，Win10+ 内置）。
+rustflags = ["-C", "link-arg=-static", "-C", "target-feature=+crt-static"]

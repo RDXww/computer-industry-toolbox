@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-12-28 05:11:51",
+  "seed": 20261227,
+  "reps": 5,
+  "warmup": 1,
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python_executable": "C:\\Users\\<user>\\AppData\\Local\\Doubao\\User Data\\sandbox_runtime\\bases\\443d029cf52a32ab98529bf54f395ce1\\python\\python.exe",
+    "python_version": "3.13.16",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "cargo": "cargo 1.88.0 (873a06493 2025-05-10)",
+    "rustc_host": "x86_64-pc-windows-msvc"
+  },
+  "binary": {
+    "found": true,
+    "path": "C:\\Users\\<user>\\Desktop\\本地AI\\计算机行业工具箱\\toolbox\\native\\target\\x86_64-pc-windows-gnu\\release\\toolbox-native.exe",
+    "bytes": 398336,
+    "version": "toolbox-native 0.1.0 rustc 1.101.0 target x86_64-pc-windows-gnu"
+  },
+  "rows": [
+    {
+      "tool": "text.diff",
+      "tier": "small_1KB",
+      "input_bytes": 5873,
+      "input_lines": 180,
+      "backend": "python",
+      "median_ms": 0.586,
+      "min_ms": 0.577,
+      "max_ms": 0.617,
+      "samples_ms": [
+        0.611,
+        0.577,
+        0.617,
+        0.586,
+        0.586
+      ],
+      "ok": true,
+      "output_items": 98,
+      "error": null
+    },
+    {
+      "tool": "text.diff",
+      "tier": "medium_64KB",
+      "input_bytes": 77612,
+      "input_lines": 2400,
+      "backend": "python",
+      "median_ms": 146.185,
+      "min_ms": 145.233,
+      "max_ms": 148.788,
+      "samples_ms": [
+        148.788,
+        146.185,
+        145.529,
+        147.133,
+        145.233
+      ],
+      "ok": true,
+      "output_items": 1300,
+      "error": null
+    },
+    {
+      "tool": "text.diff",
+      "tier": "large_1MB",
+      "input_bytes": 1229881,
+      "input_lines": 38000,
+      "backend": "python",
+      "median_ms": 41187.058,
+      "min_ms": 40795.671,
+      "max_ms": 41764.764,
+      "samples_ms": [
+        41120.895,
+        40795.671,
+        41187.058,
+        41368.113,
+        41764.764
+      ],
+      "ok": true,
+      "output_items": 20539,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "small_45steps",
+      "input_bytes": 129,
+      "input_lines": 14,
+      "backend": "python",
+      "median_ms": 0.032,
+      "min_ms": 0.029,
+      "max_ms": 0.047,
+      "samples_ms": [
+        0.047,
+        0.035,
+        0.032,
+        0.03,
+        0.029
+      ],
+      "ok": true,
+      "output_steps": 45,
+      "output_chars": 10,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "medium_1Msteps",
+      "input_bytes": 65,
+      "input_lines": 10,
+      "backend": "python",
+      "median_ms": 192.938,
+      "min_ms": 188.401,
+      "max_ms": 193.952,
+      "samples_ms": [
+        193.498,
+        193.952,
+        190.913,
+        192.938,
+        188.401
+      ],
+      "ok": true,
+      "output_steps": 1000002,
+      "output_chars": 0,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "large_9p5Msteps",
+      "input_bytes": 66,
+      "input_lines": 10,
+      "backend": "python",
+      "median_ms": 1747.233,
+      "min_ms": 1717.283,
+      "max_ms": 1776.55,
+      "samples_ms": [
+        1747.233,
+        1729.999,
+        1717.283,
+        1747.281,
+        1776.55
+      ],
+      "ok": true,
+      "output_steps": 9500002,
+      "output_chars": 0,
+      "error": null
+    }
+  ],
+  "parity": [],
+  "handshake": null
+}

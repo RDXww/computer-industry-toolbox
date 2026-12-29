@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/jsonloss.js" defer></script>
+  <script src="/static/draft-store.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" width="0" height="0">
+    <defs>
+      <path id="icon-encoding" d="m7 6-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/>
+      <path id="icon-hash" d="M10 3 6 21M18 3l-4 18M4 9h17M3 15h17"/>
+      <path id="icon-crypto" d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/>
+      <path id="icon-numeric" d="M3 6h6M6 3v6M15 6h6M4 15l5 5m0-5-5 5M15 16h6m-6 4h6"/>
+      <path id="icon-text" d="M3 8V5h13v3M9.5 5v14m-3 0h6M15 11h7m-3.5 0v8M16 19h5"/>
+      <path id="icon-format" d="M9 3H8a3 3 0 0 0-3 3v3a3 3 0 0 1-3 3 3 3 0 0 1 3 3v3a3 3 0 0 0 3 3h1M15 3h1a3 3 0 0 1 3 3v3a3 3 0 0 0 3 3 3 3 0 0 0-3 3v3a3 3 0 0 1-3 3h-1"/>
+      <g id="icon-time"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></g>
+      <g id="icon-network"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/><path d="M12 8v4m-7 4v-4h14v4"/></g>
+      <g id="icon-interpreter"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></g>
+      <g id="icon-misc"><circle cx="7" cy="7" r="4"/><path d="m17 3 4 4-4 4-4-4zM3 14h8v7H3zM17 14v7m-3.5-3.5h7"/></g>
+      <path id="icon-chevron" d="m9 6 6 6-6 6"/>
+      <path id="icon-arrow" d="M4 12h16m-6-6 6 6-6 6"/>
+    </defs>
+  </svg>
+  <header>
+    <button id="menu" aria-controls="drawer" aria-expanded="false" aria-label="$menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <h1><a href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 6 6 6-6 6m9 0h7"/></svg>$title</a></h1>
+    <span class="local">$local</span>
+    <a id="builder-entry" class="builder-entry" href="/builder/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M13 4l-2 16"/></svg>$builder_entry
+    </a>
+    <a id="language" href="$language_href" lang="$other_lang">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>$switch</a>
+    <button id="theme" aria-pressed="false" aria-label="$dark_mode" title="$dark_mode">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14a9 9 0 0 1-11-11 9.1 9.1 0 1 0 11 11Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    </button>
+  </header>
+  <dialog id="drawer" aria-label="$menu"></dialog>
+  <div class="workspace">
+    <aside id="sidebar">
+      <div class="drawer-header">$menu
+        <button id="close-menu" aria-label="$close">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+        </button>
+      </div>
+      $profile_switcher
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+        <input id="search" type="search" placeholder="$search_hint" aria-label="$search" aria-keyshortcuts="/"
+               aria-controls="tool-list" autocomplete="off" spellcheck="false">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+      <a id="home" href="#" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>$home
+      </a>
+      <div class="category-label">$categories<span>$count</span></div>
+      <nav id="tool-list" aria-label="$categories">
+        <div id="nav-groups">
+$navigation
+        </div>
+        <div id="hidden-results" class="hidden-results" hidden
+             role="group" aria-label="$profile_hidden_results_label"></div>
+        <p id="no-matches" role="status" hidden>$no_matches</p>
+      </nav>
+    </aside>
+    <main>
+      <noscript>$no_script</noscript>
+      <div id="profile-notice" class="profile-notice" role="status" hidden
+           data-template="$profile_notice_template">
+        <span id="profile-notice-text"></span>
+        <button type="button" id="profile-notice-general">$profile_view_all</button>
+      </div>
+      <section id="overview">
+        <h2>$quick_access</h2>
+        <p id="guide">$guide</p>
+        <div class="shortcuts">$shortcuts</div>
+      </section>
+      <div id="tool-heading" hidden>
+        <span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use/></svg></span>
+        <div><h2></h2><code></code></div>
+      </div>
+      <form id="tool-form" method="post" autocomplete="off" spellcheck="false" novalidate hidden>
+        <h3>$parameters</h3>
+$fieldsets
+        <button type="submit" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z"/></svg>$run</button>
+      </form>
+      <section id="output" hidden>
+        <div class="result-header">
+          <h3>$result</h3>
+          <div class="result-actions">
+            <button type="button" id="copy-result" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>$copy</button>
+            <button type="button" id="download-result" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>$download</button>
+          </div>
+        </div>
+        <pre id="result" aria-live="polite" data-empty="$empty_result" data-running="$running" data-failed="$failed"></pre>
+        <span id="elapsed" data-label="$elapsed"></span>
+        <div id="copy-status" role="status" data-copied="$copied" data-failed="$copy_failed"
+             data-downloaded="$downloaded" data-download-failed="$download_failed"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

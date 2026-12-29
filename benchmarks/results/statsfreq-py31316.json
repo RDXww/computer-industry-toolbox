@@ -1,0 +1,1627 @@
+{
+  "generated_at": "2026-12-28 19:03:22",
+  "seed": 20261228,
+  "threshold_codepoints": 16384,
+  "lower_risk_codepoints": 75,
+  "lower_risk_ranges": 27,
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python_executable": "~\\AppData\\Local\\Doubao\\User Data\\sandbox_runtime\\bases\\443d029cf52a32ab98529bf54f395ce1\\python\\python.exe",
+    "python_version": "3.13.16",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "cargo": "cargo 1.88.0 (873a06493 2025-05-10)",
+    "rustc_stable_gnu": "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "cargo_stable_gnu": "cargo 1.101.0 (6b5fa4792 2026-12-16)"
+  },
+  "binary": {
+    "found": true,
+    "path": "<PROJECT_ROOT>\\toolbox\\native\\target\\x86_64-pc-windows-gnu\\release\\toolbox-native.exe",
+    "bytes": 415744,
+    "version": "toolbox-native 0.1.0 rustc 1.101.0 target x86_64-pc-windows-gnu",
+    "import_dlls": [
+      "KERNEL32.dll",
+      "api-ms-win-core-synch-l1-2-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-private-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "bcryptprimitives.dll",
+      "ntdll.dll"
+    ],
+    "mingw_runtime_dlls": []
+  },
+  "corpora": [
+    {
+      "id": "mixed_17k",
+      "description": "中英混合 + Unicode 边界，目标 17.6 KiB（门控加密档）",
+      "kind": "mixed",
+      "codepoints": 15022,
+      "utf8_bytes": 19138
+    },
+    {
+      "id": "mixed_1m",
+      "description": "中英混合，目标 1 MiB UTF-8",
+      "kind": "mixed",
+      "codepoints": 824064,
+      "utf8_bytes": 1049856
+    },
+    {
+      "id": "mixed_10m",
+      "description": "中英混合，目标 10 MiB UTF-8",
+      "kind": "mixed",
+      "codepoints": 8232056,
+      "utf8_bytes": 10487624
+    },
+    {
+      "id": "zh_1m",
+      "description": "纯中文（含中文标点），目标 1 MiB UTF-8",
+      "kind": "zh",
+      "codepoints": 350550,
+      "utf8_bytes": 1048800
+    },
+    {
+      "id": "ascii_1m",
+      "description": "纯 ASCII 英文技术词，目标 1 MiB UTF-8",
+      "kind": "ascii",
+      "codepoints": 1049610,
+      "utf8_bytes": 1049610
+    },
+    {
+      "id": "emoji_1m",
+      "description": "emoji 密集（全部被分词器丢弃），目标 1 MiB UTF-8",
+      "kind": "emoji",
+      "codepoints": 427128,
+      "utf8_bytes": 1048728
+    },
+    {
+      "id": "wide_vocab",
+      "description": "150,000 不同纯字母 token 宽词表（frequency 重点）",
+      "kind": "wide",
+      "codepoints": 1399999,
+      "utf8_bytes": 1399999
+    }
+  ],
+  "rows": [
+    {
+      "corpus": "mixed_17k",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 9,
+      "warmup": 2,
+      "codepoints": 15022,
+      "utf8_bytes": 19138,
+      "median_ms": 2.02,
+      "min_ms": 1.914,
+      "max_ms": 2.16,
+      "samples_ms": [
+        2.02,
+        2.16,
+        1.986,
+        1.963,
+        1.979,
+        2.061,
+        1.914,
+        2.124,
+        2.089
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 15022,
+          "words": 3465,
+          "lines": 71,
+          "chinese_characters": 1680,
+          "chinese_words": 1680,
+          "chinese_lines": 71,
+          "english_characters": 11361,
+          "english_words": 1785,
+          "english_lines": 71
+        }
+      }
+    },
+    {
+      "corpus": "mixed_17k",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 9,
+      "warmup": 2,
+      "codepoints": 15022,
+      "utf8_bytes": 19138,
+      "median_ms": 1.612,
+      "min_ms": 1.461,
+      "max_ms": 1.808,
+      "samples_ms": [
+        1.619,
+        1.785,
+        1.468,
+        1.528,
+        1.62,
+        1.612,
+        1.808,
+        1.461,
+        1.57
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 254,
+        "total_count": 3465
+      }
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 824064,
+      "utf8_bytes": 1049856,
+      "median_ms": 108.256,
+      "min_ms": 105.87,
+      "max_ms": 112.364,
+      "samples_ms": [
+        108.256,
+        112.364,
+        107.68,
+        111.516,
+        105.87
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 824064,
+          "words": 190080,
+          "lines": 3841,
+          "chinese_characters": 92160,
+          "chinese_words": 92160,
+          "chinese_lines": 3841,
+          "english_characters": 623232,
+          "english_words": 97920,
+          "english_lines": 3841
+        }
+      }
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 824064,
+      "utf8_bytes": 1049856,
+      "median_ms": 82.414,
+      "min_ms": 81.442,
+      "max_ms": 84.867,
+      "samples_ms": [
+        83.025,
+        81.442,
+        82.414,
+        82.245,
+        84.867
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 254,
+        "total_count": 190080
+      }
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.frequency",
+      "case_sensitive": true,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 824064,
+      "utf8_bytes": 1049856,
+      "median_ms": 76.074,
+      "min_ms": 75.446,
+      "max_ms": 77.991,
+      "samples_ms": [
+        77.991,
+        76.055,
+        75.446,
+        76.074,
+        77.061
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 254,
+        "total_count": 190080
+      }
+    },
+    {
+      "corpus": "mixed_10m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 3,
+      "warmup": 1,
+      "codepoints": 8232056,
+      "utf8_bytes": 10487624,
+      "median_ms": 1077.526,
+      "min_ms": 1075.6,
+      "max_ms": 1108.824,
+      "samples_ms": [
+        1077.526,
+        1108.824,
+        1075.6
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 8232056,
+          "words": 1898820,
+          "lines": 38361,
+          "chinese_characters": 920640,
+          "chinese_words": 920640,
+          "chinese_lines": 38361,
+          "english_characters": 6225828,
+          "english_words": 978180,
+          "english_lines": 38361
+        }
+      }
+    },
+    {
+      "corpus": "mixed_10m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 3,
+      "warmup": 1,
+      "codepoints": 8232056,
+      "utf8_bytes": 10487624,
+      "median_ms": 835.485,
+      "min_ms": 827.092,
+      "max_ms": 838.362,
+      "samples_ms": [
+        838.362,
+        827.092,
+        835.485
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 254,
+        "total_count": 1898820
+      }
+    },
+    {
+      "corpus": "zh_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 350550,
+      "utf8_bytes": 1048800,
+      "median_ms": 132.095,
+      "min_ms": 130.476,
+      "max_ms": 132.725,
+      "samples_ms": [
+        132.095,
+        132.442,
+        132.725,
+        130.476,
+        131.982
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 350550,
+          "words": 323475,
+          "lines": 1425,
+          "chinese_characters": 323475,
+          "chinese_words": 323475,
+          "chinese_lines": 1425,
+          "english_characters": 0,
+          "english_words": 0,
+          "english_lines": 0
+        }
+      }
+    },
+    {
+      "corpus": "zh_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 350550,
+      "utf8_bytes": 1048800,
+      "median_ms": 155.369,
+      "min_ms": 152.945,
+      "max_ms": 159.929,
+      "samples_ms": [
+        152.945,
+        159.929,
+        155.6,
+        153.759,
+        155.369
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 130,
+        "total_count": 323475
+      }
+    },
+    {
+      "corpus": "ascii_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1049610,
+      "utf8_bytes": 1049610,
+      "median_ms": 74.607,
+      "min_ms": 73.632,
+      "max_ms": 75.556,
+      "samples_ms": [
+        75.556,
+        74.012,
+        74.607,
+        73.632,
+        75.008
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 1049610,
+          "words": 133340,
+          "lines": 1,
+          "chinese_characters": 0,
+          "chinese_words": 0,
+          "chinese_lines": 0,
+          "english_characters": 897980,
+          "english_words": 133340,
+          "english_lines": 1
+        }
+      }
+    },
+    {
+      "corpus": "ascii_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1049610,
+      "utf8_bytes": 1049610,
+      "median_ms": 39.599,
+      "min_ms": 38.713,
+      "max_ms": 40.97,
+      "samples_ms": [
+        40.869,
+        39.287,
+        40.97,
+        38.713,
+        39.599
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 110,
+        "total_count": 133340
+      }
+    },
+    {
+      "corpus": "emoji_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 427128,
+      "utf8_bytes": 1048728,
+      "median_ms": 93.909,
+      "min_ms": 93.549,
+      "max_ms": 95.868,
+      "samples_ms": [
+        93.549,
+        94.02,
+        95.868,
+        93.909,
+        93.822
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 427128,
+          "words": 0,
+          "lines": 888,
+          "chinese_characters": 0,
+          "chinese_words": 0,
+          "chinese_lines": 0,
+          "english_characters": 0,
+          "english_words": 0,
+          "english_lines": 0
+        }
+      }
+    },
+    {
+      "corpus": "emoji_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 427128,
+      "utf8_bytes": 1048728,
+      "median_ms": 91.095,
+      "min_ms": 90.81,
+      "max_ms": 91.424,
+      "samples_ms": [
+        90.992,
+        91.424,
+        91.22,
+        90.81,
+        91.095
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 0,
+        "total_count": 0
+      }
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1399999,
+      "utf8_bytes": 1399999,
+      "median_ms": 101.249,
+      "min_ms": 100.18,
+      "max_ms": 102.957,
+      "samples_ms": [
+        101.249,
+        100.18,
+        102.957,
+        101.274,
+        100.732
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 1399999,
+          "words": 200000,
+          "lines": 1,
+          "chinese_characters": 0,
+          "chinese_words": 0,
+          "chinese_lines": 0,
+          "english_characters": 1200000,
+          "english_words": 200000,
+          "english_lines": 1
+        }
+      }
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1399999,
+      "utf8_bytes": 1399999,
+      "median_ms": 87.962,
+      "min_ms": 86.661,
+      "max_ms": 89.383,
+      "samples_ms": [
+        86.661,
+        89.383,
+        88.864,
+        87.962,
+        86.726
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 150000,
+        "total_count": 200000
+      }
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.frequency",
+      "case_sensitive": true,
+      "backend": "python",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1399999,
+      "utf8_bytes": 1399999,
+      "median_ms": 83.361,
+      "min_ms": 81.603,
+      "max_ms": 84.939,
+      "samples_ms": [
+        84.939,
+        82.746,
+        81.603,
+        83.361,
+        84.415
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 150000,
+        "total_count": 200000
+      }
+    },
+    {
+      "corpus": "mixed_17k",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 9,
+      "warmup": 2,
+      "codepoints": 15022,
+      "utf8_bytes": 19138,
+      "median_ms": 0.378,
+      "min_ms": 0.359,
+      "max_ms": 0.663,
+      "samples_ms": [
+        0.663,
+        0.444,
+        0.403,
+        0.378,
+        0.375,
+        0.46,
+        0.378,
+        0.367,
+        0.359
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 15022,
+          "words": 3465,
+          "lines": 71,
+          "chinese_characters": 1680,
+          "chinese_words": 1680,
+          "chinese_lines": 71,
+          "english_characters": 11361,
+          "english_words": 1785,
+          "english_lines": 71
+        }
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_17k",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 9,
+      "warmup": 2,
+      "codepoints": 15022,
+      "utf8_bytes": 19138,
+      "median_ms": 0.843,
+      "min_ms": 0.796,
+      "max_ms": 0.911,
+      "samples_ms": [
+        0.899,
+        0.89,
+        0.813,
+        0.843,
+        0.812,
+        0.796,
+        0.81,
+        0.892,
+        0.911
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 254,
+        "total_count": 3465
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 824064,
+      "utf8_bytes": 1049856,
+      "median_ms": 16.054,
+      "min_ms": 15.612,
+      "max_ms": 16.351,
+      "samples_ms": [
+        15.612,
+        16.248,
+        16.054,
+        15.892,
+        16.351
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 824064,
+          "words": 190080,
+          "lines": 3841,
+          "chinese_characters": 92160,
+          "chinese_words": 92160,
+          "chinese_lines": 3841,
+          "english_characters": 623232,
+          "english_words": 97920,
+          "english_lines": 3841
+        }
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 824064,
+      "utf8_bytes": 1049856,
+      "median_ms": 37.721,
+      "min_ms": 36.877,
+      "max_ms": 38.83,
+      "samples_ms": [
+        37.555,
+        37.721,
+        36.877,
+        38.83,
+        38.531
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 254,
+        "total_count": 190080
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.frequency",
+      "case_sensitive": true,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 824064,
+      "utf8_bytes": 1049856,
+      "median_ms": 20.965,
+      "min_ms": 20.692,
+      "max_ms": 22.661,
+      "samples_ms": [
+        20.692,
+        21.469,
+        20.965,
+        20.94,
+        22.661
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 254,
+        "total_count": 190080
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_10m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 3,
+      "warmup": 1,
+      "codepoints": 8232056,
+      "utf8_bytes": 10487624,
+      "median_ms": 159.342,
+      "min_ms": 158.935,
+      "max_ms": 160.527,
+      "samples_ms": [
+        159.342,
+        160.527,
+        158.935
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 8232056,
+          "words": 1898820,
+          "lines": 38361,
+          "chinese_characters": 920640,
+          "chinese_words": 920640,
+          "chinese_lines": 38361,
+          "english_characters": 6225828,
+          "english_words": 978180,
+          "english_lines": 38361
+        }
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_10m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 3,
+      "warmup": 1,
+      "codepoints": 8232056,
+      "utf8_bytes": 10487624,
+      "median_ms": 378.013,
+      "min_ms": 370.49,
+      "max_ms": 378.183,
+      "samples_ms": [
+        370.49,
+        378.013,
+        378.183
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 254,
+        "total_count": 1898820
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "zh_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 350550,
+      "utf8_bytes": 1048800,
+      "median_ms": 9.646,
+      "min_ms": 9.392,
+      "max_ms": 9.799,
+      "samples_ms": [
+        9.779,
+        9.587,
+        9.392,
+        9.646,
+        9.799
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 350550,
+          "words": 323475,
+          "lines": 1425,
+          "chinese_characters": 323475,
+          "chinese_words": 323475,
+          "chinese_lines": 1425,
+          "english_characters": 0,
+          "english_words": 0,
+          "english_lines": 0
+        }
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "zh_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 350550,
+      "utf8_bytes": 1048800,
+      "median_ms": 25.859,
+      "min_ms": 23.415,
+      "max_ms": 32.85,
+      "samples_ms": [
+        23.415,
+        25.859,
+        32.85,
+        30.635,
+        23.736
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 130,
+        "total_count": 323475
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "ascii_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1049610,
+      "utf8_bytes": 1049610,
+      "median_ms": 11.798,
+      "min_ms": 11.323,
+      "max_ms": 12.974,
+      "samples_ms": [
+        12.811,
+        11.798,
+        11.323,
+        11.794,
+        12.974
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 1049610,
+          "words": 133340,
+          "lines": 1,
+          "chinese_characters": 0,
+          "chinese_words": 0,
+          "chinese_lines": 0,
+          "english_characters": 897980,
+          "english_words": 133340,
+          "english_lines": 1
+        }
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "ascii_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1049610,
+      "utf8_bytes": 1049610,
+      "median_ms": 34.879,
+      "min_ms": 34.578,
+      "max_ms": 35.603,
+      "samples_ms": [
+        35.603,
+        34.578,
+        34.879,
+        35.081,
+        34.626
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 110,
+        "total_count": 133340
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "emoji_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 427128,
+      "utf8_bytes": 1048728,
+      "median_ms": 10.278,
+      "min_ms": 10.111,
+      "max_ms": 10.606,
+      "samples_ms": [
+        10.121,
+        10.278,
+        10.606,
+        10.495,
+        10.111
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 427128,
+          "words": 0,
+          "lines": 888,
+          "chinese_characters": 0,
+          "chinese_words": 0,
+          "chinese_lines": 0,
+          "english_characters": 0,
+          "english_words": 0,
+          "english_lines": 0
+        }
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "emoji_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 427128,
+      "utf8_bytes": 1048728,
+      "median_ms": 16.455,
+      "min_ms": 16.125,
+      "max_ms": 16.654,
+      "samples_ms": [
+        16.654,
+        16.125,
+        16.455,
+        16.482,
+        16.395
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 0,
+        "total_count": 0
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1399999,
+      "utf8_bytes": 1399999,
+      "median_ms": 15.194,
+      "min_ms": 14.869,
+      "max_ms": 15.373,
+      "samples_ms": [
+        15.194,
+        15.291,
+        14.869,
+        15.373,
+        15.08
+      ],
+      "summary": {
+        "ok": true,
+        "stats": {
+          "characters": 1399999,
+          "words": 200000,
+          "lines": 1,
+          "chinese_characters": 0,
+          "chinese_words": 0,
+          "chinese_lines": 0,
+          "english_characters": 1200000,
+          "english_words": 200000,
+          "english_lines": 1
+        }
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1399999,
+      "utf8_bytes": 1399999,
+      "median_ms": 126.968,
+      "min_ms": 125.035,
+      "max_ms": 129.581,
+      "samples_ms": [
+        127.43,
+        125.035,
+        126.968,
+        129.581,
+        126.332
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 150000,
+        "total_count": 200000
+      },
+      "parity_equal": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.frequency",
+      "case_sensitive": true,
+      "backend": "native_forced",
+      "reps": 5,
+      "warmup": 1,
+      "codepoints": 1399999,
+      "utf8_bytes": 1399999,
+      "median_ms": 104.701,
+      "min_ms": 101.063,
+      "max_ms": 106.129,
+      "samples_ms": [
+        104.701,
+        105.087,
+        106.129,
+        101.063,
+        101.454
+      ],
+      "summary": {
+        "ok": true,
+        "distinct_keys": 150000,
+        "total_count": 200000
+      },
+      "parity_equal": true
+    }
+  ],
+  "speedups": [
+    {
+      "corpus": "mixed_17k",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "python_median_ms": 2.02,
+      "native_median_ms": 0.378,
+      "speedup_x": 5.34,
+      "python_min_ms": 1.914,
+      "python_max_ms": 2.16,
+      "native_min_ms": 0.359,
+      "native_max_ms": 0.663,
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_17k",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "python_median_ms": 1.612,
+      "native_median_ms": 0.843,
+      "speedup_x": 1.91,
+      "python_min_ms": 1.461,
+      "python_max_ms": 1.808,
+      "native_min_ms": 0.796,
+      "native_max_ms": 0.911,
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "python_median_ms": 108.256,
+      "native_median_ms": 16.054,
+      "speedup_x": 6.74,
+      "python_min_ms": 105.87,
+      "python_max_ms": 112.364,
+      "native_min_ms": 15.612,
+      "native_max_ms": 16.351,
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "python_median_ms": 82.414,
+      "native_median_ms": 37.721,
+      "speedup_x": 2.18,
+      "python_min_ms": 81.442,
+      "python_max_ms": 84.867,
+      "native_min_ms": 36.877,
+      "native_max_ms": 38.83,
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.frequency",
+      "case_sensitive": true,
+      "python_median_ms": 76.074,
+      "native_median_ms": 20.965,
+      "speedup_x": 3.63,
+      "python_min_ms": 75.446,
+      "python_max_ms": 77.991,
+      "native_min_ms": 20.692,
+      "native_max_ms": 22.661,
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_10m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "python_median_ms": 1077.526,
+      "native_median_ms": 159.342,
+      "speedup_x": 6.76,
+      "python_min_ms": 1075.6,
+      "python_max_ms": 1108.824,
+      "native_min_ms": 158.935,
+      "native_max_ms": 160.527,
+      "parity_equal": true
+    },
+    {
+      "corpus": "mixed_10m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "python_median_ms": 835.485,
+      "native_median_ms": 378.013,
+      "speedup_x": 2.21,
+      "python_min_ms": 827.092,
+      "python_max_ms": 838.362,
+      "native_min_ms": 370.49,
+      "native_max_ms": 378.183,
+      "parity_equal": true
+    },
+    {
+      "corpus": "zh_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "python_median_ms": 132.095,
+      "native_median_ms": 9.646,
+      "speedup_x": 13.69,
+      "python_min_ms": 130.476,
+      "python_max_ms": 132.725,
+      "native_min_ms": 9.392,
+      "native_max_ms": 9.799,
+      "parity_equal": true
+    },
+    {
+      "corpus": "zh_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "python_median_ms": 155.369,
+      "native_median_ms": 25.859,
+      "speedup_x": 6.01,
+      "python_min_ms": 152.945,
+      "python_max_ms": 159.929,
+      "native_min_ms": 23.415,
+      "native_max_ms": 32.85,
+      "parity_equal": true
+    },
+    {
+      "corpus": "ascii_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "python_median_ms": 74.607,
+      "native_median_ms": 11.798,
+      "speedup_x": 6.32,
+      "python_min_ms": 73.632,
+      "python_max_ms": 75.556,
+      "native_min_ms": 11.323,
+      "native_max_ms": 12.974,
+      "parity_equal": true
+    },
+    {
+      "corpus": "ascii_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "python_median_ms": 39.599,
+      "native_median_ms": 34.879,
+      "speedup_x": 1.14,
+      "python_min_ms": 38.713,
+      "python_max_ms": 40.97,
+      "native_min_ms": 34.578,
+      "native_max_ms": 35.603,
+      "parity_equal": true
+    },
+    {
+      "corpus": "emoji_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "python_median_ms": 93.909,
+      "native_median_ms": 10.278,
+      "speedup_x": 9.14,
+      "python_min_ms": 93.549,
+      "python_max_ms": 95.868,
+      "native_min_ms": 10.111,
+      "native_max_ms": 10.606,
+      "parity_equal": true
+    },
+    {
+      "corpus": "emoji_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "python_median_ms": 91.095,
+      "native_median_ms": 16.455,
+      "speedup_x": 5.54,
+      "python_min_ms": 90.81,
+      "python_max_ms": 91.424,
+      "native_min_ms": 16.125,
+      "native_max_ms": 16.654,
+      "parity_equal": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "python_median_ms": 101.249,
+      "native_median_ms": 15.194,
+      "speedup_x": 6.66,
+      "python_min_ms": 100.18,
+      "python_max_ms": 102.957,
+      "native_min_ms": 14.869,
+      "native_max_ms": 15.373,
+      "parity_equal": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "python_median_ms": 87.962,
+      "native_median_ms": 126.968,
+      "speedup_x": 0.69,
+      "python_min_ms": 86.661,
+      "python_max_ms": 89.383,
+      "native_min_ms": 125.035,
+      "native_max_ms": 129.581,
+      "parity_equal": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.frequency",
+      "case_sensitive": true,
+      "python_median_ms": 83.361,
+      "native_median_ms": 104.701,
+      "speedup_x": 0.8,
+      "python_min_ms": 81.603,
+      "python_max_ms": 84.939,
+      "native_min_ms": 101.063,
+      "native_max_ms": 106.129,
+      "parity_equal": true
+    }
+  ],
+  "parity": [
+    {
+      "corpus": "mixed_17k",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "mixed_17k",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "mixed_1m",
+      "tool": "text.frequency",
+      "case_sensitive": true,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "mixed_10m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "mixed_10m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "zh_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "zh_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "ascii_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "ascii_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "emoji_1m",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "emoji_1m",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.stats",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.frequency",
+      "case_sensitive": false,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "corpus": "wide_vocab",
+      "tool": "text.frequency",
+      "case_sensitive": true,
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    }
+  ],
+  "routing": {
+    "total_requests": 26,
+    "bridge_calls": 20,
+    "hit_rate": 0.7692,
+    "per_corpus": [
+      {
+        "corpus": "mixed_17k",
+        "tool": "text.stats",
+        "codepoints": 15022,
+        "bridge_calls": 0,
+        "requests": 1,
+        "bridge": false,
+        "reason": "below_threshold",
+        "last_response_ok": null
+      },
+      {
+        "corpus": "mixed_17k",
+        "tool": "text.frequency",
+        "codepoints": 15022,
+        "bridge_calls": 0,
+        "requests": 1,
+        "bridge": false,
+        "reason": "below_threshold",
+        "last_response_ok": null
+      },
+      {
+        "corpus": "mixed_1m",
+        "tool": "text.stats",
+        "codepoints": 824064,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "mixed_1m",
+        "tool": "text.frequency",
+        "codepoints": 824064,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "mixed_10m",
+        "tool": "text.stats",
+        "codepoints": 8232056,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "mixed_10m",
+        "tool": "text.frequency",
+        "codepoints": 8232056,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "zh_1m",
+        "tool": "text.stats",
+        "codepoints": 350550,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "zh_1m",
+        "tool": "text.frequency",
+        "codepoints": 350550,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "ascii_1m",
+        "tool": "text.stats",
+        "codepoints": 1049610,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "ascii_1m",
+        "tool": "text.frequency",
+        "codepoints": 1049610,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "emoji_1m",
+        "tool": "text.stats",
+        "codepoints": 427128,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "emoji_1m",
+        "tool": "text.frequency",
+        "codepoints": 427128,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "wide_vocab",
+        "tool": "text.stats",
+        "codepoints": 1399999,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      },
+      {
+        "corpus": "wide_vocab",
+        "tool": "text.frequency",
+        "codepoints": 1399999,
+        "bridge_calls": 1,
+        "requests": 1,
+        "bridge": true,
+        "reason": "bridge",
+        "last_response_ok": true
+      }
+    ],
+    "boundary": [
+      {
+        "kind": "cjk",
+        "codepoints": 16383,
+        "tool": "text.stats",
+        "utf8_bytes": 49149,
+        "bridge_calls": 0,
+        "bridge": false
+      },
+      {
+        "kind": "cjk",
+        "codepoints": 16383,
+        "tool": "text.frequency",
+        "utf8_bytes": 49149,
+        "bridge_calls": 0,
+        "bridge": false
+      },
+      {
+        "kind": "cjk",
+        "codepoints": 16384,
+        "tool": "text.stats",
+        "utf8_bytes": 49152,
+        "bridge_calls": 1,
+        "bridge": true
+      },
+      {
+        "kind": "cjk",
+        "codepoints": 16384,
+        "tool": "text.frequency",
+        "utf8_bytes": 49152,
+        "bridge_calls": 1,
+        "bridge": true
+      },
+      {
+        "kind": "cjk",
+        "codepoints": 16385,
+        "tool": "text.stats",
+        "utf8_bytes": 49155,
+        "bridge_calls": 1,
+        "bridge": true
+      },
+      {
+        "kind": "cjk",
+        "codepoints": 16385,
+        "tool": "text.frequency",
+        "utf8_bytes": 49155,
+        "bridge_calls": 1,
+        "bridge": true
+      },
+      {
+        "kind": "emoji",
+        "codepoints": 16383,
+        "tool": "text.stats",
+        "utf8_bytes": 65532,
+        "bridge_calls": 0,
+        "bridge": false
+      },
+      {
+        "kind": "emoji",
+        "codepoints": 16383,
+        "tool": "text.frequency",
+        "utf8_bytes": 65532,
+        "bridge_calls": 0,
+        "bridge": false
+      },
+      {
+        "kind": "emoji",
+        "codepoints": 16384,
+        "tool": "text.stats",
+        "utf8_bytes": 65536,
+        "bridge_calls": 1,
+        "bridge": true
+      },
+      {
+        "kind": "emoji",
+        "codepoints": 16384,
+        "tool": "text.frequency",
+        "utf8_bytes": 65536,
+        "bridge_calls": 1,
+        "bridge": true
+      },
+      {
+        "kind": "emoji",
+        "codepoints": 16385,
+        "tool": "text.stats",
+        "utf8_bytes": 65540,
+        "bridge_calls": 1,
+        "bridge": true
+      },
+      {
+        "kind": "emoji",
+        "codepoints": 16385,
+        "tool": "text.frequency",
+        "utf8_bytes": 65540,
+        "bridge_calls": 1,
+        "bridge": true
+      }
+    ]
+  }
+}

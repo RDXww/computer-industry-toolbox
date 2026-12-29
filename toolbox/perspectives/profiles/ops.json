@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "ops",
+  "order": 30,
+  "default": false,
+  "name_zh": "运维与 SRE",
+  "name_en": "Operations",
+  "description_zh": "面向运维与 SRE：网络、时间调度、文件完整性、日志文本处理、数据格式、编码字符集、容量数值、认证密钥与标识命名；冷门实验工具收入折叠的进阶组，玩具与取色器默认隐藏（搜索仍可命中）。",
+  "description_en": "For operations and SRE: networking, scheduling, file integrity, log and text processing, data formats, encoding and charsets, capacity and numeric math, authentication and secrets, IDs and naming. Niche experiments are collapsed under Advanced; toys and the color picker are hidden from the menu but searchable.",
+  "groups": [
+    {
+      "id": "ops-network",
+      "name_zh": "网络与运维",
+      "name_en": "Network & Operations",
+      "collapsed": false,
+      "tools": [
+        "network.cidr",
+        "network.tcp",
+        "network.dns",
+        "network.http",
+        "network.url"
+      ]
+    },
+    {
+      "id": "ops-time",
+      "name_zh": "时间与调度",
+      "name_en": "Time & Scheduling",
+      "collapsed": false,
+      "tools": [
+        "time.cron",
+        "time.timestamp",
+        "time.date_diff"
+      ]
+    },
+    {
+      "id": "ops-integrity",
+      "name_zh": "文件完整性与哈希",
+      "name_en": "File Integrity & Hashing",
+      "collapsed": false,
+      "tools": [
+        "hash.compare",
+        "hash.sha256",
+        "hash.sha512",
+        "hash.md5"
+      ]
+    },
+    {
+      "id": "ops-log",
+      "name_zh": "日志与文本处理",
+      "name_en": "Logs & Text Processing",
+      "collapsed": false,
+      "tools": [
+        "text.regex",
+        "text.frequency",
+        "text.stats",
+        "text.dedup",
+        "text.sort",
+        "text.diff"
+      ]
+    },
+    {
+      "id": "ops-format",
+      "name_zh": "数据格式转换",
+      "name_en": "Data Format Conversion",
+      "collapsed": false,
+      "tools": [
+        "format.json",
+        "format.csv_json"
+      ]
+    },
+    {
+      "id": "ops-encoding",
+      "name_zh": "编码与字符集",
+      "name_en": "Encoding & Character Sets",
+      "collapsed": false,
+      "tools": [
+        "encoding.charset",
+        "encoding.base64",
+        "encoding.base64url",
+        "encoding.hex",
+        "encoding.url",
+        "encoding.jwt",
+        "crypto.xor"
+      ]
+    },
+    {
+      "id": "ops-capacity",
+      "name_zh": "容量与数值计算",
+      "name_en": "Capacity & Numeric Computing",
+      "collapsed": false,
+      "tools": [
+        "numeric.bytes",
+        "numeric.base",
+        "numeric.bitwise"
+      ]
+    },
+    {
+      "id": "ops-auth",
+      "name_zh": "认证与密钥",
+      "name_en": "Authentication & Secrets",
+      "collapsed": false,
+      "tools": [
+        "crypto.totp",
+        "crypto.pbkdf2",
+        "crypto.token",
+        "crypto.jwt",
+        "crypto.password_strength",
+        "hash.hmac",
+        "hash.file",
+        "misc.randstr"
+      ]
+    },
+    {
+      "id": "ops-identity",
+      "name_zh": "标识与命名",
+      "name_en": "IDs & Naming",
+      "collapsed": false,
+      "tools": [
+        "hash.uuid4",
+        "misc.uuid",
+        "misc.naming"
+      ]
+    },
+    {
+      "id": "ops-advanced",
+      "name_zh": "进阶与实验",
+      "name_en": "Advanced & Experiments",
+      "collapsed": true,
+      "tools": [
+        "encoding.base32",
+        "encoding.html",
+        "encoding.unicode_escape",
+        "hash.sha1",
+        "hash.crc32",
+        "numeric.ieee754",
+        "misc.endian",
+        "misc.codepage",
+        "format.xml",
+        "time.timezone",
+        "text.case",
+        "interpreter.expression"
+      ]
+    }
+  ],
+  "hidden": [
+    "encoding.morse",
+    "encoding.rot13",
+    "interpreter.brainfuck",
+    "interpreter.lisp",
+    "interpreter.stack_vm",
+    "misc.color"
+  ],
+  "quick": [
+    "network.cidr",
+    "hash.file",
+    "text.regex",
+    "crypto.totp",
+    "crypto.pbkdf2",
+    "crypto.jwt"
+  ],
+  "unlisted_group": {
+    "id": "ops-more",
+    "name_zh": "其他工具",
+    "name_en": "More tools",
+    "collapsed": true
+  }
+}

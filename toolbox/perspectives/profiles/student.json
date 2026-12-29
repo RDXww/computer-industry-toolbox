@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "student",
+  "order": 10,
+  "default": false,
+  "name_zh": "学生视角",
+  "name_en": "Student",
+  "description_zh": "按计算机课程组织全部 59 个工具：程序设计、数制、编码字符集、密码学入门、网络、文本数据、时间调度与开发效率，全部展开不隐藏。",
+  "description_en": "All 59 tools organized by computing courses: programming, number systems, encoding and charsets, cryptography basics, networks, text and data, time and scheduling, and productivity. Everything is expanded and visible.",
+  "groups": [
+    {
+      "id": "stu-program",
+      "name_zh": "程序设计与解释器",
+      "name_en": "Programming & Interpreters",
+      "collapsed": false,
+      "tools": [
+        "interpreter.expression",
+        "interpreter.stack_vm",
+        "interpreter.brainfuck",
+        "interpreter.lisp"
+      ]
+    },
+    {
+      "id": "stu-numeric",
+      "name_zh": "计算机组成与数制",
+      "name_en": "Computer Organization & Number Systems",
+      "collapsed": false,
+      "tools": [
+        "numeric.base",
+        "numeric.bitwise",
+        "numeric.ieee754",
+        "numeric.bytes",
+        "misc.endian"
+      ]
+    },
+    {
+      "id": "stu-encoding",
+      "name_zh": "编码与字符集",
+      "name_en": "Encoding & Character Sets",
+      "collapsed": false,
+      "tools": [
+        "encoding.base64",
+        "encoding.base64url",
+        "encoding.jwt",
+        "encoding.base32",
+        "encoding.hex",
+        "encoding.url",
+        "encoding.html",
+        "encoding.charset",
+        "encoding.unicode_escape",
+        "encoding.morse",
+        "encoding.rot13",
+        "misc.codepage"
+      ]
+    },
+    {
+      "id": "stu-crypto",
+      "name_zh": "密码学入门：哈希、认证与口令",
+      "name_en": "Cryptography Basics: Hashing, Auth & Secrets",
+      "collapsed": false,
+      "badge_zh": "新",
+      "badge_en": "New",
+      "tools": [
+        "hash.md5",
+        "hash.sha1",
+        "hash.sha256",
+        "hash.sha512",
+        "hash.hmac",
+        "hash.crc32",
+        "hash.uuid4",
+        "crypto.pbkdf2",
+        "crypto.password_strength",
+        "crypto.token",
+        "crypto.totp",
+        "crypto.jwt",
+        "crypto.xor"
+      ]
+    },
+    {
+      "id": "stu-network",
+      "name_zh": "计算机网络",
+      "name_en": "Computer Networks",
+      "collapsed": false,
+      "tools": [
+        "network.cidr",
+        "network.url",
+        "network.tcp",
+        "network.dns",
+        "network.http"
+      ]
+    },
+    {
+      "id": "stu-text-data",
+      "name_zh": "文本与数据处理",
+      "name_en": "Text & Data Processing",
+      "collapsed": false,
+      "tools": [
+        "text.stats",
+        "text.frequency",
+        "text.dedup",
+        "text.sort",
+        "text.case",
+        "text.diff",
+        "text.regex",
+        "format.json",
+        "format.csv_json",
+        "format.xml"
+      ]
+    },
+    {
+      "id": "stu-time",
+      "name_zh": "时间与调度",
+      "name_en": "Time & Scheduling",
+      "collapsed": false,
+      "tools": [
+        "time.timestamp",
+        "time.date_diff",
+        "time.timezone",
+        "time.cron"
+      ]
+    },
+    {
+      "id": "stu-misc",
+      "name_zh": "开发效率与杂项",
+      "name_en": "Productivity & Miscellaneous",
+      "collapsed": false,
+      "tools": [
+        "misc.color",
+        "misc.naming",
+        "misc.randstr",
+        "misc.uuid",
+        "hash.file",
+        "hash.compare"
+      ]
+    }
+  ],
+  "hidden": [],
+  "quick": [
+    "encoding.base64",
+    "hash.sha256",
+    "crypto.jwt",
+    "text.regex",
+    "format.json",
+    "network.cidr"
+  ],
+  "unlisted_group": {
+    "id": "stu-more",
+    "name_zh": "其他工具",
+    "name_en": "More tools",
+    "collapsed": true
+  }
+}

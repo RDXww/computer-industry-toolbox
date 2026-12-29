@@ -1,0 +1,325 @@
+{
+  "generated_at": "2026-12-28 05:04:37",
+  "seed": 20261227,
+  "reps": 5,
+  "warmup": 1,
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python_executable": "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "python_version": "3.13.0",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "cargo": "cargo 1.88.0 (873a06493 2025-05-10)",
+    "rustc_host": "x86_64-pc-windows-msvc"
+  },
+  "binary": {
+    "found": true,
+    "path": "C:\\Users\\<user>\\Desktop\\本地AI\\计算机行业工具箱\\toolbox\\native\\target\\x86_64-pc-windows-gnu\\release\\toolbox-native.exe",
+    "bytes": 398336,
+    "version": "toolbox-native 0.1.0 rustc 1.101.0 target x86_64-pc-windows-gnu"
+  },
+  "rows": [
+    {
+      "tool": "text.diff",
+      "tier": "small_1KB",
+      "input_bytes": 5873,
+      "input_lines": 180,
+      "backend": "python",
+      "median_ms": 0.644,
+      "min_ms": 0.63,
+      "max_ms": 0.752,
+      "samples_ms": [
+        0.643,
+        0.752,
+        0.644,
+        0.651,
+        0.63
+      ],
+      "ok": true,
+      "output_items": 98,
+      "error": null
+    },
+    {
+      "tool": "text.diff",
+      "tier": "medium_64KB",
+      "input_bytes": 77612,
+      "input_lines": 2400,
+      "backend": "python",
+      "median_ms": 158.122,
+      "min_ms": 155.96,
+      "max_ms": 158.617,
+      "samples_ms": [
+        158.122,
+        158.338,
+        157.776,
+        155.96,
+        158.617
+      ],
+      "ok": true,
+      "output_items": 1300,
+      "error": null
+    },
+    {
+      "tool": "text.diff",
+      "tier": "large_1MB",
+      "input_bytes": 1229881,
+      "input_lines": 38000,
+      "backend": "python",
+      "median_ms": 44359.963,
+      "min_ms": 43848.251,
+      "max_ms": 44391.241,
+      "samples_ms": [
+        43848.251,
+        44176.238,
+        44391.241,
+        44359.963,
+        44384.335
+      ],
+      "ok": true,
+      "output_items": 20539,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "small_45steps",
+      "input_bytes": 129,
+      "input_lines": 14,
+      "backend": "python",
+      "median_ms": 0.03,
+      "min_ms": 0.028,
+      "max_ms": 0.041,
+      "samples_ms": [
+        0.041,
+        0.034,
+        0.03,
+        0.029,
+        0.028
+      ],
+      "ok": true,
+      "output_steps": 45,
+      "output_chars": 10,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "medium_1Msteps",
+      "input_bytes": 65,
+      "input_lines": 10,
+      "backend": "python",
+      "median_ms": 193.373,
+      "min_ms": 189.326,
+      "max_ms": 196.639,
+      "samples_ms": [
+        191.405,
+        189.326,
+        196.639,
+        193.962,
+        193.373
+      ],
+      "ok": true,
+      "output_steps": 1000002,
+      "output_chars": 0,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "large_9p5Msteps",
+      "input_bytes": 66,
+      "input_lines": 10,
+      "backend": "python",
+      "median_ms": 1765.292,
+      "min_ms": 1745.628,
+      "max_ms": 1850.358,
+      "samples_ms": [
+        1765.292,
+        1764.107,
+        1745.628,
+        1793.781,
+        1850.358
+      ],
+      "ok": true,
+      "output_steps": 9500002,
+      "output_chars": 0,
+      "error": null
+    },
+    {
+      "tool": "text.diff",
+      "tier": "small_1KB",
+      "input_bytes": 5873,
+      "input_lines": 180,
+      "backend": "native",
+      "median_ms": 0.431,
+      "min_ms": 0.386,
+      "max_ms": 0.552,
+      "samples_ms": [
+        0.552,
+        0.432,
+        0.413,
+        0.431,
+        0.386
+      ],
+      "ok": true,
+      "output_items": 98,
+      "error": null
+    },
+    {
+      "tool": "text.diff",
+      "tier": "medium_64KB",
+      "input_bytes": 77612,
+      "input_lines": 2400,
+      "backend": "native",
+      "median_ms": 13.969,
+      "min_ms": 13.494,
+      "max_ms": 14.438,
+      "samples_ms": [
+        14.231,
+        13.494,
+        14.438,
+        13.899,
+        13.969
+      ],
+      "ok": true,
+      "output_items": 1300,
+      "error": null
+    },
+    {
+      "tool": "text.diff",
+      "tier": "large_1MB",
+      "input_bytes": 1229881,
+      "input_lines": 38000,
+      "backend": "native",
+      "median_ms": 3158.888,
+      "min_ms": 3125.472,
+      "max_ms": 3175.057,
+      "samples_ms": [
+        3163.912,
+        3150.802,
+        3175.057,
+        3125.472,
+        3158.888
+      ],
+      "ok": true,
+      "output_items": 20539,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "small_45steps",
+      "input_bytes": 129,
+      "input_lines": 14,
+      "backend": "native",
+      "median_ms": 0.175,
+      "min_ms": 0.122,
+      "max_ms": 0.314,
+      "samples_ms": [
+        0.175,
+        0.265,
+        0.131,
+        0.314,
+        0.122
+      ],
+      "ok": true,
+      "output_steps": 45,
+      "output_chars": 10,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "medium_1Msteps",
+      "input_bytes": 65,
+      "input_lines": 10,
+      "backend": "native",
+      "median_ms": 3.967,
+      "min_ms": 3.636,
+      "max_ms": 4.025,
+      "samples_ms": [
+        3.988,
+        4.025,
+        3.967,
+        3.636,
+        3.7
+      ],
+      "ok": true,
+      "output_steps": 1000002,
+      "output_chars": 0,
+      "error": null
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "large_9p5Msteps",
+      "input_bytes": 66,
+      "input_lines": 10,
+      "backend": "native",
+      "median_ms": 36.515,
+      "min_ms": 34.271,
+      "max_ms": 37.349,
+      "samples_ms": [
+        37.257,
+        36.438,
+        34.271,
+        37.349,
+        36.515
+      ],
+      "ok": true,
+      "output_steps": 9500002,
+      "output_chars": 0,
+      "error": null
+    }
+  ],
+  "parity": [
+    {
+      "tool": "text.diff",
+      "tier": "small_1KB",
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "tool": "text.diff",
+      "tier": "medium_64KB",
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "tool": "text.diff",
+      "tier": "large_1MB",
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "small_45steps",
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "medium_1Msteps",
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    },
+    {
+      "tool": "interpreter.stack_vm",
+      "tier": "large_9p5Msteps",
+      "equal": true,
+      "python_ok": true,
+      "native_ok": true
+    }
+  ],
+  "handshake": {
+    "median_ms": 7.243,
+    "min_ms": 6.732,
+    "samples_ms": [
+      10.286,
+      6.732,
+      8.072,
+      7.243,
+      7.19
+    ]
+  }
+}
